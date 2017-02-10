@@ -16,7 +16,7 @@ IL2CPPで使用できないクラスは、ビルトイン関数機能で代用�
 
 ## ノート
 
-[Unityのバグとして既に報告済み](https://issuetracker.unity3d.com/issues/when-using-il2cpp-the-system-dot-type-dot-getconstructors-system-dot-type-dot-getmember-system-dot-type-dot-getmethod-do-not-work-well)
+[Unityへバグとして既に報告されていた](https://issuetracker.unity3d.com/issues/when-using-il2cpp-the-system-dot-type-dot-getconstructors-system-dot-type-dot-getmember-system-dot-type-dot-getmethod-do-not-work-well)
 
 
 
