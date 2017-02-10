@@ -4,8 +4,11 @@ IL2CPPでビルドを作成した際、動作しないケースがある。
 
 ## 原因
 
-Type.GetMethods()とType.GetConstructors()で取得できないクラスがある。
-例） UnityEngine.GameObject
+Type.GetMethods()とType.GetConstructors()で取得できないクラスがある。  
+例）   
+<pre>
+var a = new UnityEngine.GameObject();
+</pre>
 
 ## 対処方法
 
