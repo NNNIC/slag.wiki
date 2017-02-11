@@ -13,7 +13,10 @@ Unityにて動作。
 Windows 10  
 
 Unity 5.5  
+
+Visual Studio Community 2015
   
+
 ## ビルド
 
 Windows 10 OK  
