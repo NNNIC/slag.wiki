@@ -1,11 +1,39 @@
 # 概要
 
-IL2CPPではUnity関連のＡＰＩが使用できない。   
+IL2CPPではUnity関連の多くのAPIが使用できない。   
 実行時のUnity関連API取得にて不正な値が返すバグのため。   
 現時点(2017/2)での修正はない。   
 本バグの回避策を示す。
 
 # 振替クラス
+
+ランタイムがAPI検索失敗時に代用のAPIを検索し実行する仕組み。    
+  
+※ 振替クラスと命名したのは、クラス名のプリフィックスを "F_" としたため。  
+  
+振替クラスの格納場所 :　https://github.com/NNNIC/slag/tree/master/SLAG/Project/slagUnity/Assets/slag/slagunity/Scripts/builtinIl2cpp  
+  
+# 仕様
+  
+## クラス名
+  
+振替したいクラス名(Type.FullName)の "."(ピリオド) を "\_" (アンダーバー) に変更し、接頭語に "F\_" を追加。  
+  
+
+## コンストラクタ
+
+
+
+## メソッド
+
+
+## メンバ
+
+
+
+
+  
+  
 
 
 
