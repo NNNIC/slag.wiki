@@ -10,7 +10,8 @@ Unityにて動作。
 
 ## Unity Editor 
   
-Windows 10 
+Windows 10  
+
 Unity 5.5  
   
 ## ビルド
