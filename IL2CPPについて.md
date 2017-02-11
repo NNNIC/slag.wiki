@@ -13,10 +13,10 @@ IL2CPPではUnity関連の多くのAPIが使用できない。
 
 # 振替クラス機能
   
-ランタイムがAPI検索失敗時に代用のAPIを検索し実行する仕組み。    
+ランタイムがAPI検索失敗時に振替クラスの代用APIを実行する    
   
  
-※ 振替クラスと命名したのは、クラス名のプリフィックスを "F_" としたため。  
+※ 振替クラスと命名したのは、クラス名のプリフィックスを "F_" としたため  
   
  
 振替クラスの格納場所 :　https://github.com/NNNIC/slag/tree/master/SLAG/Project/slagUnity/Assets/slag/slagunity/Scripts/builtinIl2cpp  
@@ -26,13 +26,13 @@ IL2CPPではUnity関連の多くのAPIが使用できない。
     
 ## クラス名
    
-振替したいクラス名(Type.FullName)の "."(ピリオド) を "\_" (アンダーバー) に変更し、接頭語に "F\_" を追加。  
+振替したいクラス名(Type.FullName)の "."(ピリオド) を "\_" (アンダーバー) に変更し、接頭語に "F\_" を追加  
   
 
 ## コンストラクタ
 
-代用のコンストラクタ関数を"\_\_NEW\_\_([引数])"と記述。  
-オリジナルを呼出す。  
+代用のコンストラクタ関数を"\_\_NEW\_\_([引数])"と記述  
+オリジナルを呼出す  
    
   
 <pre>
@@ -48,11 +48,11 @@ public static GameObject __NEW__(string s)
   
 ## メソッド
   
-オリジナルがstatic関数と非staticで記述が異なる。
+オリジナルがstatic関数と非staticで記述が異なる
   
 1. static関数
   
-オリジナルと同じ関数宣言。
+オリジナルと同じ関数宣言
 
 <pre>
 public static GameObject CreatePrimitive(PrimitiveType type)
@@ -63,7 +63,7 @@ public static GameObject CreatePrimitive(PrimitiveType type)
   
 2. 非static関数
 
-最初の引数をオリジナルが所属するクラスオブジェクトとする。
+最初の引数をオリジナルが所属するクラスオブジェクトとする
 
 <pre>
 public static object AddComponent(GameObject o, Type type)
@@ -76,7 +76,7 @@ public static object AddComponent(GameObject o, Type type)
 
 1. SET
 
-次のフォーマットで宣言。
+次のフォーマットで宣言
   
 <pre>
 public static __SET__メンバ名(object o, object v) {  /* セット */   }
@@ -91,7 +91,7 @@ public static void    __SET__name(object o, object v)        { ((GameObject)o).n
 
 2. GET時
   
-次のフォーマットで宣言。  
+次のフォーマットで宣言  
   
 <pre>
 public static object  __GET__メンバ名(object o)                  { return  値;　　　　　　　　　          }
