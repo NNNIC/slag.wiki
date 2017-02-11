@@ -1,7 +1,7 @@
 # 概要
 
 IL2CPPではUnity関連の多くのAPIが使用できない。   
-実行時のUnity関連API取得にて不正な値が返すバグのため。   
+実行時のUnity関連API取得で不正な値を返すバグのため。   
 [現時点(2017/2)での修正はない。](https://issuetracker.unity3d.com/issues/when-using-il2cpp-the-system-dot-type-dot-getconstructors-system-dot-type-dot-getmember-system-dot-type-dot-getmethod-do-not-work-well)   
 本バグの回避策として振替クラス機能を提供。
 
