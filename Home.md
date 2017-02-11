@@ -1,5 +1,3 @@
-Welcome to the slag wiki!
-
 # 概要
   
 C#で作成のスクリプトシステム。  
@@ -31,7 +29,9 @@ N:ドライブが作成され、エクスプローラがオープン
 3. "N:\\Project\\slagUnity\\Assets\\slag\\slagunity\0.Menu.unity"をダブルクリックし、UnityEditor起動
 4. Unityのプレイボタン押下でデモが開始
 
-# 文法
+# スクリプト仕様
+
+[[スクリプト仕様]]
 
 # アプリへの組込について
 
