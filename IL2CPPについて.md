@@ -5,6 +5,10 @@ IL2CPPではUnity関連の多くのAPIが使用できない。
 [現時点(2017/2)での修正はない。](https://issuetracker.unity3d.com/issues/when-using-il2cpp-the-system-dot-type-dot-getconstructors-system-dot-type-dot-getmember-system-dot-type-dot-getmethod-do-not-work-well)   
 本バグの回避策として振替クラス機能を提供。
 
+# 注意
+
+振替クラスとＡＰＩが用意されていないと正しく動作しません。  
+
 # 振替クラス機能
 
 ランタイムがAPI検索失敗時に代用のAPIを検索し実行する仕組み。    
