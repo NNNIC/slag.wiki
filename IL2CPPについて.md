@@ -16,7 +16,7 @@ IL2CPPではUnity関連の多くのAPIが使用できない。
 ランタイムがAPI検索失敗時に振替クラスの代用APIを実行する    
   
  
-※ 振替クラスと命名したのは、クラス名のプリフィックスを "F_" としたため  
+※ 振替クラスと命名したのは、クラス名のプリフィックスを "F_" としたため  (英文では Fixの'F'とする)
   
  
 振替クラスの格納場所 :　https://github.com/NNNIC/slag/tree/master/SLAG/Project/slagUnity/Assets/slag/slagunity/Scripts/builtinIl2cpp  
