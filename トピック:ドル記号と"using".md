@@ -6,7 +6,7 @@
 var mesh = new mesh();
 </pre>
   
-コンパイル時には次のように解釈されます。 
+コンパイル時には次のように間違った解釈になります。 
 <pre>
 "using UnityEngine";
 var UnityEngine.Mesh = new UnityEngine.Mesh();
@@ -16,10 +16,17 @@ var UnityEngine.Mesh = new UnityEngine.Mesh();
   
 これを防ぐため、C#の変数名としては利用ができないドル記号($)を利用します。  
   
+ドル記号を使った場合
 <pre>
 "using UnityEngine";
 var $mesh = new mesh();
 </pre>
+  
+この場合、以下のように正しく解釈されます。
 
+<pre>
+"using UnityEngine";
+var $mesh = new UnityEngine.Mesh();
+</pre>
 
 
