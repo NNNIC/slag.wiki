@@ -12,7 +12,7 @@ Windows 10
 
 Unity 5.5  
 
-Visual Studio Community 2015
+Visual Studio Community 2015 リモートモニター
   
 
 ## ビルド
