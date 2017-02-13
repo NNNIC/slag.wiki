@@ -26,7 +26,9 @@ iOS 未検証
 2. "slag/SLAG/Ｎドライブ作成.bat" を実行  
 N:ドライブが作成され、エクスプローラがオープン
 3. "N:\\Project\\slagUnity\\Assets\\slag\\slagunity\0.Menu.unity"をダブルクリックし、UnityEditor起動
-4. Unityのプレイボタン押下でデモが開始
+4. Unityのプレイボタン押下で[[デモ]]が開始<br><br>
+
+参照：[[デモ]]<br><br>
 
 # スクリプト仕様
 
