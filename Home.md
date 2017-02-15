@@ -3,7 +3,7 @@
 C#言語で作成のスクリプトシステム。  
 Unityにて動作。  
 
-> 参照  [Readme](https://github.com/NNNIC/slag/blob/master/README.md)
+> 参照  [README](https://github.com/NNNIC/slag/blob/master/README.md)
 
 # 環境
 
