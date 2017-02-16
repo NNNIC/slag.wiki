@@ -3,30 +3,28 @@
 例えば・・  
 <pre>
 "using UnityEngine";
-var mesh = new mesh();
+var mesh = "これは文字列です";
+var n = mesh.length;
 </pre>
   
 コンパイル時には次のように間違った解釈になります。 
 <pre>
 "using UnityEngine";
-var UnityEngine.Mesh = new UnityEngine.Mesh();
+var mesh = "これは文字列です";
+var n = UnityEngine.Mesh.length;  // lengthは存在しない
 </pre>
   
-名前空間の確認は状況を確認せずに行っているためです。  
+名前空間の補完は変数名に追加して検索され、存在が確認できればメソッドの一致を確認せず割り当ててるためです。
   
 これを防ぐため、C#の変数名としては利用ができないドル記号($)を利用します。  
   
 ドル記号を使った場合
 <pre>
 "using UnityEngine";
-var $mesh = new mesh();
+var $mesh = "これは文字列です";
+var n = $mesh.length;
 </pre>
   
-この場合、以下のように正しく解釈されます。
-
-<pre>
-"using UnityEngine";
-var $mesh = new UnityEngine.Mesh();
-</pre>
+この場合変換されず、正しく解釈されます。
 
 
