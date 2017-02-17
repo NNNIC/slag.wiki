@@ -2,7 +2,7 @@
 
 スクリプトする際に便利なHashtableについての説明
 
-# 例１
+# 代入について
 
 以下のように使用
 
@@ -21,7 +21,7 @@ Dump(ht); // 出力 {cat:Nya,STR:hoge,inu:One,NUM:567}
 
 </pre>
 
-# 解説
+## 解説
 
 組込関数 Hashtable()は "new System.Collections.Hashtable()"と同意<br>
 2種類の方法で利用<br>
@@ -36,21 +36,22 @@ Dump(ht);
 </pre>
 
 
-#例２
+# 関数指定
 
 <pre>
-function callback($ht,$a)
+function callback($ht,$a,$b)
 {
-    $ht.a = $a;
+    $ht.a = $a + " " +$b;
 }
 
 var $g_ht = Hashtable();
 $g_ht.cb = callback;
+$g_ht.cb("Hello","slag");
+PrintLn($g_ht.a);
 
-$g_ht.cb("Hello!");
-
-Dump($g_ht);
 </pre>
+
+# 解説
 
 
 
