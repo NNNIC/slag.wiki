@@ -1,6 +1,6 @@
 # 概要
 
-スクリプトする際に便利なHashtableについての説明
+Hashtableの便利な機能の説明
 
 # 代入について
 
@@ -45,13 +45,16 @@ function callback($ht,$a,$b)
 }
 
 var $g_ht = Hashtable();
-$g_ht.cb = callback;
-$g_ht.cb("Hello","slag");
-PrintLn($g_ht.a);
+$g_ht.cb = callback;      //関数指定
+$g_ht.cb("Hello","slag"); //呼出し
+PrintLn($g_ht.a);         //出力  Hell slag
 
 </pre>
 
 # 解説
+
+ハッシュテーブルの要素として関数を指定可能<br>
+よびだされた関数の第一引数は呼出し元のハッシュテーブル<br>
 
 
 
