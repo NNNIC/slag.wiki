@@ -47,7 +47,7 @@ function callback($ht,$a,$b)
 var $g_ht = Hashtable();
 $g_ht.cb = callback;      //関数指定
 $g_ht.cb("Hello","slag"); //呼出し
-PrintLn($g_ht.a);         //出力  Hell slag
+PrintLn($g_ht.a);         //出力  Hello slag
 
 </pre>
 
