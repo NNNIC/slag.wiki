@@ -2,7 +2,7 @@
 
 スクリプトする際に便利なHashtableについての説明
 
-# 例
+# 例１
 
 以下のように使用
 
@@ -17,9 +17,46 @@ PrintLn(ht.num);   // 出力 567
 ht["cat"] = "Nya";
 ht["inu"] = "One";
 
-
+Dump(ht); // 出力 {cat:Nya,STR:hoge,inu:One,NUM:567}
 
 </pre>
+
+# 解説
+
+組込関数 Hashtable()は "new System.Collections.Hashtable()"と同意<br>
+2種類の方法で利用<br>
+>1. 配列キーをメンバーとして
+><pre> ht.str= "hoge"; </pre>
+>2. 配列キーを添字として
+><pre> ht["str"] = "hoge"</pre>
+
+>> 注意 メンバで利用するときキーは大文字になるが添字の場合はそのままとなる<br>上記をDumpすると<br><pre>
+Dump(ht);
+{STR:hoge,str:hoge}
+</pre>
+
+
+#例２
+
+<pre>
+function callback($ht,$a)
+{
+    $ht.a = $a;
+}
+
+var $g_ht = Hashtable();
+$g_ht.cb = callback;
+
+$g_ht.cb("Hello!");
+
+Dump($g_ht);
+</pre>
+
+
+
+
+
+
 
 
 
