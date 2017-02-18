@@ -1,7 +1,7 @@
 # 概要
   
-C#言語で作成のスクリプトシステム。  
-Unityにて動作。  
+C#で作成のUnity用スクリプトシステム<br>
+移植性も考慮<br>
 
 > 参照  [README](https://github.com/NNNIC/slag/blob/master/README.md)
 
