@@ -1,7 +1,6 @@
 # 概要
   
-C#で作成のUnity用スクリプトシステム<br>
-移植性も考慮<br>
+Unity用スクリプトシステム<br>
 
 > 参照  [README](https://github.com/NNNIC/slag/blob/master/README.md)
 
