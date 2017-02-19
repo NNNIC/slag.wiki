@@ -35,6 +35,17 @@ Dump(ht);
 {STR:hoge,str:hoge}
 </pre>
 
+## キーリストの取得
+
+上記の手法により、通常の方法(ハッシュテーブルのkeysメンバ使用)で取得できない。<br>
+よって、以下の関数で取得。
+<pre>
+var ht = Hashtable();
+ht.x = 10;
+var keys = HashtableKeys(ht); // キーコレクション取得
+</pre>
+
+
 
 # 関数指定
 
