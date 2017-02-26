@@ -1,4 +1,4 @@
-参照 :  [slagunity_builtinfunc.cs](slagunity_builtinfunc.cs)
+参照 :  [slagunity_builtinfunc.cs](https://github.com/NNNIC/slag/blob/master/SLAG/Project/slagUnity/Assets/slag/slagunity/Scripts/builtin/slagunity_builtinfunc.cs)
 
 
 |命令|説明|例|
