@@ -1,4 +1,4 @@
-ph
+参照 :  [slagunity_builtinfunc.cs](slagunity_builtinfunc.cs)
 
 
 |命令|説明|例|
