@@ -50,7 +50,7 @@ var keys = HashtableKeys(ht); // キーコレクション取得
 # 関数指定
 
 <pre>
-function callback($ht,$a,$b)
+function callback($ht,$a,$b) //第一引数に所属するハッシュテーブル
 {
     $ht.a = $a + " " +$b;
 }
