@@ -4,6 +4,9 @@ Unity用スクリプトシステム<br>
 
 > 参照  [README](https://github.com/NNNIC/slag/blob/master/README.md)
 
+# 履歴
+Ver 0.7 2017/3/26 リモートモニター改善
+
 # 環境
 
 ## Unity Editor 
