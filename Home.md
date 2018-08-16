@@ -5,7 +5,8 @@ Unity用スクリプトシステム<br>
 > 参照  [README](https://github.com/NNNIC/slag/blob/master/README.md)
 
 # 履歴
-ver 0.7 2018/8/16 Unity2018.2対応
+
+ver 0.7 2018/8/16 Unity2018.2対応<br>
 Ver 0.7 2017/3/26 リモートモニター改善
 
 # 環境
