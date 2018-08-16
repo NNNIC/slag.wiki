@@ -15,7 +15,7 @@ Ver 0.7 2017/3/26 リモートモニター改善
   
 Windows 10  
 
-Unity 5.5  
+Unity 2018.2  
 
 Visual Studio Community 2015 リモートモニター
   
